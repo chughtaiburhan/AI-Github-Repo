@@ -101,9 +101,7 @@ export default function Page() {
   initial={{ x: -240, opacity: 0 }}
   animate={{ x: 0, opacity: 1 }}
   transition={{ type: "spring", stiffness: 80 }}
-  className="hidden lg:block lg:relative top-0 left-0 h-full w-[240px] min-w-[240px] 
-             border-r border-dotted border-white/10 p-4 bg-neutral-950"
->
+  className="hidden lg:block lg:relative top-0 left-0 h-full w-[240px] min-w-[240px]  border-r border-dotted border-white/10 p-4 bg-neutral-950">
   <Sidebar />
 </motion.div>
 
@@ -138,9 +136,7 @@ export default function Page() {
   initial={{ x: 260, opacity: 0 }}
   animate={{ x: 0, opacity: 1 }}
   transition={{ delay: 0.05, type: "spring", stiffness: 70 }}
-  className="hidden lg:block lg:relative top-0 right-0 h-full w-[260px] min-w-[260px] 
-             border-l border-dotted border-white/10 p-4 bg-neutral-950"
->
+  className="hidden lg:block lg:relative top-0 right-0 h-full w-[260px] min-w-[260px] border-l border-dotted border-white/10 p-4 bg-neutral-950">
   <RIghtLayout />
 </motion.div>
 

@@ -13,9 +13,7 @@ const RIghtLayout = () => {
         {[1, 2, 3, 4].map((i) => (
           <div
             key={i}
-            className='bg-black/30 backdrop-blur-md p-3 rounded-xl 
-                       border border-white/5 hover:border-[#ff083e] 
-                       transition duration-300 cursor-pointer'
+            className='bg-black/30 backdrop-blur-md p-3 rounded-xl border border-white/5 hover:border-[#ff083e] transition duration-300 cursor-pointer'
           >
             <div className='flex items-center gap-2'>
               
