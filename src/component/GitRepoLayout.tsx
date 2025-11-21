@@ -9,11 +9,14 @@ import AddProjectModal from "@/component/AddProject";
 
 // Form type
 export interface ProjectFormData {
-  projectName: string;
-  gitRepoLink: string;
-  projectUploadRoute: string;
+  projectType: "new" | "existing"; // NEW
+  projectName?: string;            // optional for existing
+  projectDescription?: string;
+  gitRepoLink?: string;            // required for existing
+  projectUploadFiles: File[];      // uploaded files
   selectedAITask: "SEO" | "CodeReadability" | "";
 }
+
 
 const GitRepoLayout: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);

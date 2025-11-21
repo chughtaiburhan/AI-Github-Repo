@@ -13,7 +13,6 @@ const Login: React.FC = () => {
     try {
       const result = await signInWithPopup(auth, provider);
 
-      // Get GitHub access token
       const credential = GithubAuthProvider.credentialFromResult(result);
       const token = credential?.accessToken;
 
